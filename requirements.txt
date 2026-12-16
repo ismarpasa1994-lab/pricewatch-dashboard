@@ -2,3 +2,4 @@ streamlit
 pandas
 holidays
 beautifulsoup4
+openpyxl
